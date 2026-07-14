@@ -26,6 +26,7 @@ app.use(
       "https://www.tesseract-gnit.online",
       "http://localhost:5173",
       "https://tesseract-two.vercel.app",
+      "https://tesseract-frontend-redeployed.vercel.app",
     ],
     // origin: "http://localhost:5173",
     credentials: true,
